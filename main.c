@@ -11,4 +11,7 @@ int main(){
     };
 
     menu();
-    }
+
+    free(pc.ram.memory);
+    return 0;
+}
