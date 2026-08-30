@@ -7,3 +7,5 @@ typedef struct{
     Processor processor;
     RAM ram;
 } Pc;
+
+extern Pc pc;
